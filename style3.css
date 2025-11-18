@@ -1,0 +1,13 @@
+body {
+    display: flex;
+    width: 20%;
+    height: 100vh;
+    gap: 50px;
+}
+
+#deuxième {
+    display: flex;
+    gap: 25px;
+    margin-top: 25px;
+
+}
